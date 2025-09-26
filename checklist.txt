@@ -1,0 +1,6 @@
+echo 
+"[✓] Python version verified (3.13.7)
+[✓] Virtual environment (venv) created and activated
+[✓] Django version (5.2.6) checked and installed
+[✓] runserver executed successfully
+[✓] Git remote repository set and linked"

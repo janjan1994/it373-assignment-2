@@ -1,0 +1,5 @@
+# Reflection
+
+Setting up the Django environment was both a learning experience and a challenge. One of the first difficulties I encountered was making sure the correct Python version was installed, since some dependencies required Python 3.10 or higher. To solve this, I checked my system version using `python –version` and upgraded where necessary. Another challenge was creating and activating the virtual environment. Initially, I forgot to activate it, which led to errors when installing Django. Once I properly activated the venv, all packages were isolated and installed correctly.  
+
+Configuring Django itself was straightforward, but running the server the first time gave me errors because I hadn’t applied migrations. Running `python manage.py migrate` fixed that issue. Finally, setting up Git with a remote repository was confusing at first, especially linking my local project to GitHub. I resolved this by carefully following Git commands: `git init`, `git remote add origin`, and `git push -u origin main`.
